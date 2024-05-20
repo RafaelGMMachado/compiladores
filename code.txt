@@ -1,5 +1,13 @@
-latinha i = 0;
-amendoim ( i < 10 ){
-    canta ("FOII");
+latinha numero;
+latinha fatorial = 1;
+
+canta("Digite um numero");
+bebe("%d", &numero);
+
+latinha i = 1;
+boateAzul (i; i <= numero; i++){
+    fatorial = fatorial*i;
 }
-PT
+
+canta("O fatorial do numero é");
+canta("%d", fatorial);
