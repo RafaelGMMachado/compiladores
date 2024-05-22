@@ -1,25 +1,30 @@
-latinha a;
-latinha b;
-latinha c;
-dose d;
+latinha n;
 
-canta("Programa Teste");
-canta("Digite A");
-bebe("%d", &a);
-canta("Digite B");
-bebe("%d", &b);
+canta("Digite um número maior que 0");
+bebe("%d", &n);
 
-velho(a < b){
-    c = a + b;
+velho (n <= 0){
+    canta("O valor deve ser maior que 0");
 }
 barreiro{
-    c = a - b;
+    latinha fib1 = 0;
+    latinha fib2 = 1;
+    latinha proximo = 1;
+    latinha i = 1;
+
+    canta("%d", fib1);
+    canta("");
+
+    boateAzul(i; i < n; i++){
+        velho (i == 1){
+            proximo = fib2;
+        }
+        barreiro{
+            proximo = fib1 + fib2;
+            fib1 = fib2;
+            fib2 = proximo;
+        }
+        canta("%d", proximo);
+        canta("");
+    }
 }
-
-canta("C e igual a");
-canta("%d", c);
-
-d = c / (a + b);
-
-canta("D e igual a");
-canta("%f", d);
